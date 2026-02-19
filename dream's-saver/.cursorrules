@@ -1,0 +1,22 @@
+# Dream's Saver – Cursor rules
+
+This project uses rules from [awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules). All 175+ rules are available in `.cursor/rules/` (as .mdc files). Enable any rule from the Cursor rules picker or they apply when matching file patterns.
+
+## Project stack
+- React 18, TypeScript, Vite
+- Supabase (auth + data), TanStack React Query, Zustand, Zod
+- Framer Motion, Lucide React, react-router-dom, react-hot-toast
+
+## Always-on guidelines (from awesome-cursorrules)
+
+- Verify information before presenting it; do not assume or speculate.
+- Make changes file by file so mistakes can be spotted.
+- Preserve existing code and structures; do not remove unrelated functionality.
+- Provide edits in a single chunk per file; no multi-step instructions for the same file.
+- Use explicit variable names; follow the project's existing coding style.
+- Consider performance, security, error handling, and edge cases.
+- Suggest or add unit tests for new or modified code.
+- Avoid magic numbers; use named constants.
+
+## Optional rules
+Open `.cursor/rules/` to see all rules (React, TypeScript, testing, etc.). Use **Cursor Settings > Rules** or the rule picker in chat to enable specific rules for your task.
